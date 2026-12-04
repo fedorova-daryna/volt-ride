@@ -1,0 +1,228 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:ital,wdth,wght@0,62..125,900;1,62..125,900&family=Manrope:wght@400;600;800&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script src="js/script.js" defer></script>
+    <title>Volt/Ride — нічний мото-рейв</title>
+  </head>
+  <body>
+    <header class="header" id="top">
+      <a class="header__logo" href="#top" aria-label="Volt/Ride — на початок сторінки">
+        <svg class="header__logo-icon" width="36" height="36" viewBox="0 0 36 36" aria-hidden="true">
+          <rect width="36" height="36" fill="#0B0B0B" />
+          <path d="M20 5 L10 20 H17 L15 31 L26 15 H19 Z" fill="#FFC700" />
+        </svg>
+        <span class="header__logo-text display-text">Volt/Ride</span>
+      </a>
+
+      <nav class="header__nav" aria-label="Головне меню">
+        <a class="header__link" href="#about">Подія</a>
+        <a class="header__link" href="#similar">Заходи</a>
+        <a class="header__link" href="#dates">Дати</a>
+        <a class="header__link" href="#gallery">Галерея</a>
+        <a class="header__link" href="#footer">Про нас</a>
+      </nav>
+
+      <div class="header__actions">
+        <p class="header__location">
+          <svg
+            width="18"
+            height="18"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.4"
+            aria-hidden="true">
+            <path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z" />
+            <circle cx="12" cy="9.5" r="2.5" />
+          </svg>
+          Київ · Паркінг P-3
+        </p>
+        <a class="header__ticket" href="#dates">Квитки</a>
+      </div>
+    </header>
+    <main>
+      <section class="hero" id="about">
+        <h1 class="hero__title display-text">Electric<br />Night Ride.</h1>
+        <div class="hero__media">
+          <video
+            class="hero__video"
+            src="assets/hero-video.mp4"
+            poster="assets/hero-poster.jpg"
+            autoplay
+            muted
+            loop
+            playsinline
+            aria-label="Мотоцикліст їде нічною вулицею"></video>
+          <span class="hero__tag hero__tag--left">volt.ride</span>
+          <span class="hero__tag hero__tag--right">0:30</span>
+          <p class="hero__greeting">
+            <span class="hero__letter--fill">O</span><span class="hero__letter--outline">H HI</span
+            ><span class="hero__letter--fill">!</span>
+          </p>
+        </div>
+
+        <div class="hero__bottom">
+          <div class="hero__slogan">
+            <p class="hero__slogan-title display-text">Ride it.<br />Hear it.<br />Own the night.</p>
+            <p class="hero__text">
+              Нічний мото-рейв на підземному паркінгу: техно-сети до ранку, стант-шоу, світло й ревіння моторів.
+              Приїжджай на своєму байку або приходь як глядач — паркінг для мото безкоштовний.
+            </p>
+          </div>
+          <div class="hero__promo">
+            <p class="hero__promo-label">Реєструйся з кодом</p>
+            <strong class="hero__promo-code display-text">“RIDE”</strong>
+            <p class="hero__promo-label">і отримай −20%<br />на ранній квиток.</p>
+          </div>
+        </div>
+      </section>
+
+      <section class="similar" id="similar">
+        <div class="similar__head">
+          <h2 class="similar__title display-text">More rides.</h2>
+          <p class="similar__text">Схожі заходи від Volt/Ride в інших містах. Один квиток-пас — три ночі.</p>
+        </div>
+        <div class="similar__list">
+          <article class="event-card">
+            <img
+              src="assets/event-lviv.jpg"
+              alt="Двоє мотоциклістів у неоновому світлі нічного міста"
+              class="event-card__img" />
+            <div class="event-card__body">
+              <p class="event-card__meta">Львів · 20 березня</p>
+              <h3 class="event-card__title display-text">Neon Pit Stop</h3>
+              <p class="event-card__text">Неонова ніч у старому депо: drum &amp; bass і виставка кастомів.</p>
+              <a href="#dates" class="event-card__link">Детальніше →</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <img
+              src="assets/event-odesa.jpg"
+              alt="Силует мотоцикліста біля моря на заході сонця"
+              class="event-card__img" />
+            <div class="event-card__body">
+              <p class="event-card__meta">Одеса · 3 квітня</p>
+              <h3 class="event-card__title display-text">Midnight Torque</h3>
+              <p class="event-card__text">Заїзд уздовж моря на світанку й afterparty на даху.</p>
+              <a href="#dates" class="event-card__link">Детальніше →</a>
+            </div>
+          </article>
+
+          <article class="event-card">
+            <img src="assets/event-dnipro.jpg" alt="Зелені лазери над натовпом на вечірці" class="event-card__img" />
+            <div class="event-card__body">
+              <p class="event-card__meta">Дніпро · 17 квітня</p>
+              <h3 class="event-card__title display-text">Asphalt Bass</h3>
+              <p class="event-card__text">Індустріальний цех, важкий бас і дрег-рейси на 201 метр.</p>
+              <a href="#dates" class="event-card__link">Детальніше →</a>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="dates" id="dates">
+        <h2 class="dates__title display-text">Pick your night.</h2>
+        <div class="dates__list">
+          <button type="button" class="date-card" data-label="12 березня, 22:00" data-price="650">
+            <span class="date-card__day">П’ятниця</span>
+            <span class="date-card__num display-text">12</span>
+            <span class="date-card__month">Березня · 22:00</span>
+            <span class="date-card__note">Відкриття сезону</span>
+            <span class="date-card__price">від 650 ₴</span>
+          </button>
+
+          <button type="button" class="date-card date-card--active" data-label="13 березня, 22:00" data-price="900">
+            <span class="date-card__day">Субота</span>
+            <span class="date-card__num display-text">13</span>
+            <span class="date-card__month">Березня · 22:00</span>
+            <span class="date-card__note">Головна ніч · стант-шоу</span>
+            <span class="date-card__price">від 900 ₴</span>
+          </button>
+
+          <button type="button" class="date-card" data-label="14 березня, 20:00" data-price="550">
+            <span class="date-card__day">Неділя</span>
+            <span class="date-card__num display-text">14</span>
+            <span class="date-card__month">Березня · 20:00</span>
+            <span class="date-card__note">Chill ride · ранній фініш</span>
+            <span class="date-card__price">від 550 ₴</span>
+          </button>
+        </div>
+
+        <div class="dates__summary">
+          <p class="dates__selected">
+            Обрано: <strong class="dates__selected-label">13 березня, 22:00</strong> · Квиток від
+            <span class="dates__selected-price">900</span> ₴ · VIP 1 800 ₴
+          </p>
+          <a href="#footer" class="dates__buy">Купити квиток</a>
+        </div>
+      </section>
+
+      <section class="gallery" id="gallery">
+        <div class="gallery__head">
+          <h2 class="gallery__title display-text">Last time.</h2>
+          <p class="gallery__text">
+            Як це виглядало на минулих заїздах. 1 200 гостей, 340 байків, одна дуже довга ніч.
+          </p>
+        </div>
+
+        <div class="gallery__grid">
+          <img
+            src="assets/gallery-1.jpg"
+            alt="Натовп із піднятими руками в синьому світлі сцени"
+            class="gallery__img gallery__img--big" />
+          <img src="assets/gallery-2.jpg" alt="Двоє райдерів на спортбайках у гаражі" class="gallery__img" />
+          <div class="gallery__tile">
+            <p class="gallery__tile-text">
+              <span class="hero__letter--fill">OH</span><span class="hero__letter--outline"> HI!</span>
+            </p>
+          </div>
+          <img src="assets/gallery-3.jpg" alt="Мотозліт на підземному паркінгу" class="gallery__img" />
+          <img src="assets/gallery-4.jpg" alt="Мотоцикліст робить вілі" class="gallery__img" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer" id="footer">
+      <div class="footer__inner">
+        <div class="footer__cols">
+          <div class="footer__col footer__col--about">
+            <p class="footer__label">Про нас</p>
+            <p class="footer__about">
+              Volt/Ride — команда, що з 2021 року робить нічні мото-події: звук, світло, безпечний трек і спільнота
+              райдерів по всій Україні.
+            </p>
+          </div>
+
+          <div class="footer__col">
+            <p class="footer__label">Контакти</p>
+            <a href="mailto:hello@example.com" class="footer__link">hello@example.com</a>
+            <p class="footer__info">+380 44 000 00 00</p>
+            <p class="footer__info">Київ · Паркінг P-3</p>
+          </div>
+
+          <div class="footer__col">
+            <p class="footer__label">Соцмережі</p>
+            <a href="#" class="footer__link">Instagram</a>
+            <a href="#" class="footer__link">TikTok</a>
+            <a href="#" class="footer__link">Telegram</a>
+          </div>
+        </div>
+
+        <p class="footer__logo display-text">Volt/Ride</p>
+
+        <div class="footer__bottom">
+          <p>© 2027 Volt/Ride. Учбовий концепт — подія вигадана.</p>
+          <p>Дизайн: Федорова Дарина</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
