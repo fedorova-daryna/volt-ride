@@ -162,6 +162,8 @@ main {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  /* мотоцикл у кадрі праворуч — на вузькому екрані зсуваємо кадр до нього */
+  object-position: 85% center;
 }
 
 .hero__tag {
